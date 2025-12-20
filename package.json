@@ -1,0 +1,25 @@
+{
+  "name": "day_14_prac",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sagar8078/day_14_prac.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sagar8078/day_14_prac/issues"
+  },
+  "homepage": "https://github.com/sagar8078/day_14_prac#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
